@@ -25,7 +25,7 @@
 <p style="text-align: justify;">Understanding these conditions helps people recognise that different Abdominal Cancer Types can produce overlapping symptoms while requiring different diagnostic approaches.</p>
 <h2 style="text-align: justify;"><strong>The Importance of Esophageal Cancer Awareness</strong></h2>
 <p style="text-align: justify;">Although esophageal cancer develops in the oesophagus rather than the abdominal cavity, it remains closely connected to digestive system health.</p>
-<p style="text-align: justify;"><a href="https://abdominalcancerday.com"><strong>Esophageal Cancer Awareness</strong></a> helps people recognise warning signs such as difficulty swallowing, persistent heartburn, chest discomfort, unexplained weight loss, and recurring indigestion.</p>
+<p style="text-align: justify;"><a href="https://www.abdominalcancerday.com/blog/esophageal-cancer-symptoms-causes-treatment"><strong>Esophageal Cancer Awareness</strong></a> helps people recognise warning signs such as difficulty swallowing, persistent heartburn, chest discomfort, unexplained weight loss, and recurring indigestion.</p>
 <p style="text-align: justify;">Raising awareness encourages individuals to discuss unusual or persistent symptoms with healthcare professionals instead of ignoring them. Educational campaigns also help communities understand the importance of recognising digestive health changes early.</p>
 <h2 style="text-align: justify;"><strong>How Can Doctors Identify Different Abdominal Cancers?</strong></h2>
 <p style="text-align: justify;">Doctors consider several factors when identifying abdominal cancer. They review a patient's medical history, evaluate symptoms, and perform physical examinations before recommending suitable diagnostic tests.</p>
